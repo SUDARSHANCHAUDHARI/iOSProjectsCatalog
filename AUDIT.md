@@ -2,6 +2,8 @@
 
 Audit date: 2026-08-10
 
+> **Snapshot:** metadata from the audit date only (counts, visibility, dirty state). It says nothing about code health or release readiness; see each repo's own review notes.
+
 ## Summary
 
 - Repositories: 15
