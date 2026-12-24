@@ -2,6 +2,8 @@
 
 Audit date: 2026-08-10
 
+> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 15 repositories; README.md now lists 18, so the figures below are out of date.
+
 > **Snapshot:** metadata from the audit date only (counts, visibility, dirty state). It says nothing about code health or release readiness; see each repo's own review notes.
 
 ## Summary
