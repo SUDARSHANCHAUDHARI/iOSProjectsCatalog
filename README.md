@@ -1,6 +1,6 @@
 # iOS Projects Catalog
 
-Private umbrella catalog for the **15** repositories in the SudarshanTechLabs **iOS Projects** category.
+Private umbrella catalog for the **18** repositories in the SudarshanTechLabs **iOS Projects** category.
 
 ## Repositories
 
@@ -9,6 +9,7 @@ Private umbrella catalog for the **15** repositories in the SudarshanTechLabs **
 | [DreamWeaveIOS](https://github.com/SUDARSHANCHAUDHARI/DreamWeaveIOS) | iOS dream journal with text and voice entries, moods, lucid dream tracking, statistics, export, and optional Gemini interpretation. | Swift | Private |
 | [FitQuickIOS](https://github.com/SUDARSHANCHAUDHARI/FitQuickIOS) | iOS 7-minute workout app with bodyweight exercise sessions, progress tracking, achievements, weight logs, and profile-based goals. | Swift | Private |
 | [FocusPulseIOS](https://github.com/SUDARSHANCHAUDHARI/FocusPulseIOS) | iOS Pomodoro focus timer with tasks, presets, session notifications, auto-start settings, and daily productivity statistics. | Swift | Private |
+| [GitGetAppVaultIOS](https://github.com/SUDARSHANCHAUDHARI/GitGetAppVaultIOS) | Native SwiftUI port of the GitGetAppVault Android app | Swift | Private |
 | [GratitudeGlowIOS](https://github.com/SUDARSHANCHAUDHARI/GratitudeGlowIOS) | iOS gratitude journal for daily entries, moods, tags, simple stats, local persistence, and light/dark mode. | Swift | Private |
 | [GravityWinsIOS](https://github.com/SUDARSHANCHAUDHARI/GravityWinsIOS) | iOS phone-drop detection app using CoreMotion, severity analysis, humorous roasts, drop history, notifications, and stats. | Swift | Private |
 | [HabitForgeIOS](https://github.com/SUDARSHANCHAUDHARI/HabitForgeIOS) | iOS gamified habit tracker with schedules, XP, levels, streaks, achievements, templates, weekly charts, and local persistence. | Swift | Private |
@@ -17,8 +18,10 @@ Private umbrella catalog for the **15** repositories in the SudarshanTechLabs **
 | [ManifestMojoIOS](https://github.com/SUDARSHANCHAUDHARI/ManifestMojoIOS) | iOS manifestation companion with daily AI posts, affirmations, text-to-speech playback, journaling, goals, and activity stats. | Swift | Private |
 | [Method369IOS](https://github.com/SUDARSHANCHAUDHARI/Method369IOS) | iOS 3-6-9 manifestation method app with guided writing sessions, intentions, streaks, journal cycles, affirmations, and reminders. | Swift | Private |
 | [MoodFlowIOS](https://github.com/SUDARSHANCHAUDHARI/MoodFlowIOS) | iOS mood tracker with check-ins, journal filters, weekly insights, coping strategies, reminders, export, and optional Gemini AI insights. | Swift | Private |
+| [MyFamilyTrackerIOS](https://github.com/SUDARSHANCHAUDHARI/MyFamilyTrackerIOS) | Native SwiftUI port of the MyFamilyTracker Android app | Swift | Private |
 | [RemindToDeleteMediaIOS](https://github.com/SUDARSHANCHAUDHARI/RemindToDeleteMediaIOS) | iOS photo-album cleanup reminder app that tracks albums, sends review notifications, supports multi-select deletion, and logs cleanup history. | Swift | Private |
 | [SleepSyncIOS](https://github.com/SUDARSHANCHAUDHARI/SleepSyncIOS) | iOS sleep tracker with sleep logs, scoring, insights, sleep-debt analysis, bedtime reminders, and local-first data storage. | Swift | Private |
+| [SoFarYetSoCloseIOS](https://github.com/SUDARSHANCHAUDHARI/SoFarYetSoCloseIOS) | Native SwiftUI port of the SoFarYetSoClose Android app | Swift | Private |
 | [SpendWiseIOS](https://github.com/SUDARSHANCHAUDHARI/SpendWiseIOS) | iOS personal expense tracker with transactions, accounts, categories, monthly budgets, spending reports, and local-first persistence. | Swift | Private |
 | [WaterExperimentIOS](https://github.com/SUDARSHANCHAUDHARI/WaterExperimentIOS) | iOS daily water intention ritual app with affirmations, water tracking, streaks, journal milestones, learning content, and reminders. | Swift | Private |
 
