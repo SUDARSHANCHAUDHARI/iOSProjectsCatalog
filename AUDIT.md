@@ -1,25 +1,23 @@
 # iOS Projects Category Audit
 
-Audit date: 2026-08-10
-
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 15 repositories; README.md now lists 18, so the figures below are out of date.
+Audit date: 2026-12-25
 
 > **Snapshot:** metadata from the audit date only (counts, visibility, dirty state). It says nothing about code health or release readiness; see each repo's own review notes.
 
 ## Summary
 
-- Repositories: 15
-- Private: 15
+- Repositories: 18
+- Private: 18
 - Public: 0
 - Archived: 0
-- Root README present: 15/15
-- Local repositories with uncommitted changes: 0/15
+- Root README present: 18/18
+- Local repositories with uncommitted changes: 0/18
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
-| Swift | 15 |
+| Swift | 18 |
 
 ## Local worktrees requiring care
 
