@@ -1,6 +1,8 @@
 # iOS Projects Catalog
 
-Private umbrella catalog for the **18** repositories in the SudarshanTechLabs **iOS Projects** category.
+Catalog of the **18** repositories in the SudarshanTechLabs **iOS Projects** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
